@@ -1,0 +1,24 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .board {
+    max-width: 350px;
+    gap: 8px;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .board {
+    max-width: 280px;
+    gap: 6px;
+    padding: 10px;
+  }
+}
